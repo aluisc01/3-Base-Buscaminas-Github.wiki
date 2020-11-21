@@ -6,4 +6,4 @@
 
 [3.Mejoras Propuestas](https://github.com/aluisc01/3-Base-Buscaminas-Github/wiki/Mejoras-propuestas)
 
-4. Pagina web del autor
+[4.Pagina web del autor](https://github.com/aluisc01/3-Base-Buscaminas-Github)
