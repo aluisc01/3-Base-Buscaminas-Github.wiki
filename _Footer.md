@@ -1,7 +1,8 @@
 # Contenido de la wiki del buscaminas:
 
-1. Manual de usuario 
-2. Manual de instalación
+[1.Manual de usuario](https://github.com/aluisc01/3-Base-Buscaminas-Github/wiki/Manual-de-usuario)
+
+[2.Manual de instalacion](https://github.com/aluisc01/3-Base-Buscaminas-Github/wiki/Manual-de-instalacion)
 
 [3.Mejoras Propuestas](https://github.com/aluisc01/3-Base-Buscaminas-Github/wiki/Mejoras-propuestas)
 
