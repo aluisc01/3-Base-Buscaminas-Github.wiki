@@ -18,8 +18,50 @@ Para crear el ejecutable desde Visual Studio Code deberemos seguir los siguiente
 
 
 Para jugar a nuestro buscaminas seguiremos estos pasos
-**1. ** Tenemos que abrir la terminal del ordenador (Windows+r) escribir cmd y darle a aceptar
-**2. ** Ir a la localización del archivo en este caso  MiBuscaminas.jar
-**3. ** Escribir java -jar MiBuscaminas.jar
+
+ **1.** Tenemos que abrir la terminal del ordenador (Windows+r) escribir cmd y darle a aceptar
+
+ **2.** Ir a la localización del archivo en este caso  MiBuscaminas.jar
+
+ **3.** Escribir java -jar MiBuscaminas.jar
 
 ![Ejecutar el juego](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/rutaejecutable.PNG)
+
+# UNA VEZ CREADO EL JAR CREAREMOS EL .EXE
+
+## Pasos a seguir
+
+**1.** Descargar  y abrir el programa launch4j
+
+**2.** Seleccionaremos donde queremos guardarlo con el nombre que queramos y el .exe (imprescindible)
+
+![Ubicacion del archivo](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/DondeGuardar.PNG)
+
+**3.** Ahora seleccionaremos el .jar que ya habremos creado
+
+![Usar el .jar](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/UsarJar.PNG)
+
+**4.** OPCIONAL. Le pondremos un icono (.icon) 
+
+![Seleccion de icono](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/SeleccionIcono.PNG)
+
+Nos debería quedar algo así
+
+![Interfaza launch4j](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/Comoquedarialaunch.PNG)
+
+
+**5.** Ahora deberemos elegir la version minima de Java Runtime Environment (JRE)
+
+![JRE](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/JREminima.PNG)
+
+**6.** Pincharemos en el engranaje de la parte superior y tendremos hecho nuestro .exe si hubiese algún fallo nos lo diría en la parte inferior.
+Ahora si queremos comprobar que funciona pincharemos en el simbolo a la derecha del engranaje y listo
+
+![Play](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/play.PNG)
+
+Si queremos abrir la aplicación solo tendremos que pinchar dos veces encima de ella y a jugar.
+
+
+
+
+
