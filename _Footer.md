@@ -1,0 +1,1 @@
+![Interfaz del buscaminas](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/Juego.PNG)
