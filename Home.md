@@ -2,4 +2,4 @@
 ### Fechas:21/Noviembre/2020
 ### Curso:2020/2021
 
-![Interfaz del buscaminas](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/Juego.PNG)
+![Interfaz del buscaminas](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/ClickDerecho.PNG)
