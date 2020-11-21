@@ -17,3 +17,7 @@ Esto lo hemos hecho con un método en el cual se recorre las celdas que la casil
 
 5.Configurador de partida , es un Dialogo en el cual le preguntamos al usuario las cifras con las que queremos jugar . Si hubiese algún error en la entrega de datos se jugaría con la configuración por defecto (10x10 y 20 minas).
 Un dialogo propio con dos FormattedTextField en los que el usuario solo puede introducir números, si por ejemplo introduce un numero de minas mayor que el numero de celdas se jugaría con la configuración por defecto. En este configurador puedes introducir cualquier cifra para el lado pero el máximo con el que jugaremos será de 50 para evitar errores en la interfaz. Cuando tengamos lista la configuración y le demos e Aceptar empezara el juego y el cronometro se pondrá en marcha
+
+
+
+Muchas gracias por su atención!
