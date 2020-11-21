@@ -1,4 +1,4 @@
-# MANUAL DE USUARIO
+# MANUAL DE INSTALACION
 
 Para crear el ejecutable deberemos seguir los siguientes pasos:
 
