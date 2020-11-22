@@ -7,6 +7,9 @@ Para jugar a nuestro buscaminas seguiremos los siguientes pasos
 
 ![Ejecutar el juego](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/rutaejecutable.PNG)
 
+### O simplemente hacer doble click en el archivo .exe
+
+### Para jugar.
 A continuación se nos abrira el configurador de la partida donde le diremos el numero de celdas por lado y las minas con las que queremos jugar.
 Si queremos jugar una partida con las opciones por defecto solo tendremos que pulsar en el botón de aceptar. 
 
