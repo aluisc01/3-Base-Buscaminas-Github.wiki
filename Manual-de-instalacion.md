@@ -33,6 +33,8 @@ Para jugar a nuestro buscaminas seguiremos estos pasos
 
 **1.** Descargar  y abrir el programa launch4j
 
+Si tenemos librerías externas deberemos introducir el .jar de las librerías en la carpeta C:\Program Files\Java\jre1.8.0_271\lib\ext
+
 **2.** Seleccionaremos donde queremos guardarlo con el nombre que queramos y el .exe (imprescindible)
 
 ![Ubicacion del archivo](https://github.com/aluisc01/3-Base-Buscaminas-Github/blob/master/imagenes/DondeGuardar.PNG)
